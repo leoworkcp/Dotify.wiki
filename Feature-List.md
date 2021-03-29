@@ -39,7 +39,7 @@ Welcome to the Discordance wiki!
   - Time Stamp of when that comment occurred. 
  
 
-## 5. User Pages
+## 5. Likes
 
 - Logged in users can create an Artist Page
 - Default users will have a default User Profile Page
@@ -48,14 +48,14 @@ Welcome to the Discordance wiki!
   - Profile Image of the user.
   - Optional Description
   - Time Stamp of when that profile was created.
-  - List of playlists that the users have created.
+  - List of playlists that the users have created
   - List of songs that the users have liked.
 
  
+## 6. Followers
 
 
-
-## 6. Production README
+## 7. Production README
 
 - Brief explanation of what the app is and does
 - How to start a development environment
