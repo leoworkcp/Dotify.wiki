@@ -39,17 +39,15 @@ Welcome to the Discordance wiki!
   - Time Stamp of when that comment occurred. 
  
 
-## 5. Likes
+## 5. Followers
 
-- Logged in users can create an Artist Page
-- Default users will have a default User Profile Page
+- Logged in users can follow another user.
 - User Profile Page:
   - Username of the user.
   - Profile Image of the user.
   - Optional Description
   - Time Stamp of when that profile was created.
-  - List of playlists that the users have created
-  - List of songs that the users have liked.
+  - List of followers and followings
 
  
 ## 6. Followers
