@@ -16,8 +16,8 @@ Welcome to the Discordance wiki!
 
 ## 3. Song CRUD
 
-- Logged in users can post a song
-- Members will be able to add/remove their songs from their library.
+- Logged in users can post a song.
+- Members will be able to add/remove their own songs.
 - Songs can be public or private
 - Songs will have:
   - Name
