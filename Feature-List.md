@@ -28,7 +28,7 @@ Welcome to the Discordance wiki!
 
 ## 3. Comments
 
-- Logged in users can post a comment on a song
+- Logged in users can post a comment on a public song
 - Users that commented on a song can add/remove their comment from their song.
 - Comments are going to be public.
 - Comments will have:
