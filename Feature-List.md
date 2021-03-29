@@ -26,7 +26,7 @@ Welcome to the Discordance wiki!
   - Duration of the Song
 
 
-## 3. Comments
+## 4. Comments
 
 - Logged in users can post a comment on a public song
 - Users that commented on a song can add/remove their comment from their song.
@@ -39,7 +39,7 @@ Welcome to the Discordance wiki!
   - Time Stamp of when that comment occurred. 
  
 
-## 4. User Pages
+## 5. User Pages
 
 - Logged in users can create an Artist Page
 - Default users will have a default User Profile Page
@@ -55,7 +55,7 @@ Welcome to the Discordance wiki!
 
 
 
-## 5. Production README
+## 6. Production README
 
 - Brief explanation of what the app is and does
 - How to start a development environment
