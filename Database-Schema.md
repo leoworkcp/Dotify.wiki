@@ -2,7 +2,7 @@
 
 
 
-![Database Schema](https://github.com/leoworkcp/Dotify/tree/master/images/database_schema.png?raw=true)
+![Database Schema](https://github.com/leoworkcp/Dotify/blob/master/images/database_schema.png.png?raw=true)
 
 
 ***
