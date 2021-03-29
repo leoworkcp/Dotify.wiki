@@ -31,12 +31,13 @@ Welcome to the Discordance wiki!
 - Logged in users can post a comment on a public song
 - Users that commented on a song can add/remove their comment from their song.
 - Comments are going to be public.
+- Logged in users can post a comment on a public song in a specific timestamp of the song(Bonus).
 - Comments will have:
   - Name of the user who commented on it.
   - Profile Image of the user.
   - Description
   - Time Stamp of when that comment occurred. 
-
+ 
 
 ## 4. User Pages
 
