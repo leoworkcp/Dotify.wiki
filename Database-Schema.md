@@ -1,9 +1,9 @@
 [Database Schema]()
 
 
-<! --
-![Database Schema](https://github.com/nkuek/discordance/blob/main/images/database_schema.png?raw=true)
--->
+
+<! --![Database Schema](https://github.com/nkuek/discordance/blob/main/images/database_schema.png?raw=true)-->
+
 
 ***
 
