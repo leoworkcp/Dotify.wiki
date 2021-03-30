@@ -100,5 +100,5 @@ Welcome to the Discordance wiki!
 
 ***
 
-[Home](./home)     -     [User Stories](./user-stories)        -      [Frontend Routes](./frontend-routes)    - [API Routes](./api-routes) -  [Database Schema](./database-schema)
+[Home](./home)     -     [User Stories](./user-stories)        -      [Frontend Routes](./frontend-routes)    - [API Routes](./api-routes) -  [Database Schema](./database-schema) - - [Sample State](./sample-state)
 
