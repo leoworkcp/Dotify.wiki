@@ -1,4 +1,4 @@
-# MVP Feature List  
+# MVP List  
 
 Welcome to the Discordance wiki!
 
