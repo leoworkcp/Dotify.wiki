@@ -3,7 +3,9 @@ Welcome to the Dotify wiki!
 
 ## [Dotify]()
 - [Feature List](./feature-list)
-- [User Stories](./user-stories)
+- [Database Schema](./database-schema)
 - [Frontend Routes](./frontend-routes)
 - [API Routes](./api-routes)
-- [Database Schema](./database-schema)
+- [Wireframes](./wireframes)
+- [Sample State](./sample-state)
+- [User Stories](./user-stories)
