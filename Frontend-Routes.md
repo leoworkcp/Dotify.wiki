@@ -1,5 +1,3 @@
-# Frontend Routes
-***
 
 ### **Home** - `/home`
  
