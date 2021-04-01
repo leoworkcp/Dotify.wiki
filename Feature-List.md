@@ -50,10 +50,10 @@ Welcome to the Discordance wiki!
   - List of followers and followings
 
  
-## 6. Followers
 
 
-## 7. Production README
+
+## 6. Production README
 
 - Brief explanation of what the app is and does
 - How to start a development environment
