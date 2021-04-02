@@ -1,7 +1,7 @@
 Welcome to the Dotify wiki!
 
 
-## [Dotify](https://dotify-sound.herokuapp.com)
+## [Dotify](https://dotify-sound-v1.herokuapp.com)
 - [Feature List](./feature-list)
 - [Database Schema](./database-schema)
 - [Frontend Routes](./frontend-routes)
