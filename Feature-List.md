@@ -1,6 +1,6 @@
 # MVP List  
 
-Welcome to the Discordance wiki!
+Welcome to the Dotify wiki!
 
 ## 1. Hosting on Heroku
 
